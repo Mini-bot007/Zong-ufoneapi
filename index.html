@@ -19,8 +19,7 @@
 <script type="module">
 const key=document.querySelector('#key'),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 try{key.value=localStorage.getItem('newmani_admin_code')||'';key.addEventListener('input',()=>localStorage.setItem('newmani_admin_code',key.value))}catch{}
-const API_BASE_URL =
-  "https://zong-ufone-backend.vercel.app";
+const API_BASE_URL ="https://zong-ufone-backend.vercel.app";
 const headers=()=>({'x-api-key':key.value});
 if(API_BASE_URL.includes('PASTE_')){document.querySelector('.badge').textContent='● API URL not configured';document.querySelector('.badge').style.color='#fbbf24';}
 const status=document.querySelector('#lookupStatus'),result=document.querySelector('#result');
